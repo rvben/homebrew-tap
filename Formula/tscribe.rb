@@ -1,7 +1,7 @@
 class Tscribe < Formula
   desc "Transcribe any video/audio URL into agent-friendly markdown using whisper.cpp"
   homepage "https://github.com/rvben/tscribe"
-  version "0.2.5"
+  version "0.3.0"
   license "MIT"
 
   depends_on "ffmpeg"
@@ -9,21 +9,21 @@ class Tscribe < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/tscribe/releases/download/v0.2.5/tscribe-aarch64-apple-darwin.tar.gz"
-      sha256 "ef89a0db961964be3648fe914b0fdbcc805c2e7cfae92fc04f5ed1ff2a707d99"
+      url "https://github.com/rvben/tscribe/releases/download/v0.3.0/tscribe-aarch64-apple-darwin.tar.gz"
+      sha256 "07e583fdffafb1d6d2a077fef9e37b9172c6a77e4bfc33cb8ff9276d42e3dc44"
     else
-      url "https://github.com/rvben/tscribe/releases/download/v0.2.5/tscribe-x86_64-apple-darwin.tar.gz"
-      sha256 "19209370fecff8a705e31d17c1a95c8bb02615971e9f73e287de0fb9dcfab20a"
+      url "https://github.com/rvben/tscribe/releases/download/v0.3.0/tscribe-x86_64-apple-darwin.tar.gz"
+      sha256 "893cbb7c298f009967c8b9144dde72ac93ef4803f377a03ae1317098784805cc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/tscribe/releases/download/v0.2.5/tscribe-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5a3ff346fb161c0bc59f581fcc373bafc80347707f71801e6448e3e5e2424026"
+      url "https://github.com/rvben/tscribe/releases/download/v0.3.0/tscribe-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3fd9b00a375fc343ddd74cd024ff61ad117049417e7e9cdecc751d662559d26f"
     else
-      url "https://github.com/rvben/tscribe/releases/download/v0.2.5/tscribe-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e557689557c0f8cd03e243003dd3b4a52b43be3ec70d7f6ff5e417b531d8dc01"
+      url "https://github.com/rvben/tscribe/releases/download/v0.3.0/tscribe-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d48ccafd5d8386db875bd1ac3e0bc2f06b5107c075750dcb81ab25821456f903"
     end
   end
 
