@@ -1,26 +1,26 @@
 class YoobiCli < Formula
   desc "Read and browse Yoobi timesheets from the command line"
   homepage "https://github.com/rvben/yoobi-cli"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/yoobi-cli/releases/download/v0.1.4/yoobi-cli-v0.1.4-aarch64-apple-darwin.tar.gz"
-      sha256 "a229a4f35d81d8ac9de72c60ef2645f013f98ee26f8f40dbe1a458b31e2bafbb"
+      url "https://github.com/rvben/yoobi-cli/releases/download/v0.1.5/yoobi-cli-v0.1.5-aarch64-apple-darwin.tar.gz"
+      sha256 "7de856f2d69dbe6e7c73210cd01fdd03e5d43176c46b04c9e98e68501d75a4c6"
     else
-      url "https://github.com/rvben/yoobi-cli/releases/download/v0.1.4/yoobi-cli-v0.1.4-x86_64-apple-darwin.tar.gz"
-      sha256 "1d8d1a79f86cb149d05bfd1e22c67fd17cbd2c34aa1187c50306cbc8237b0137"
+      url "https://github.com/rvben/yoobi-cli/releases/download/v0.1.5/yoobi-cli-v0.1.5-x86_64-apple-darwin.tar.gz"
+      sha256 "202ea2d4ecb8203fa1fcd8d2a768a1f633ceac3f6f8f652f52a577d03fa7b5f4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/yoobi-cli/releases/download/v0.1.4/yoobi-cli-v0.1.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7dfa53898d5cd70c6e305c2a66773bbfd2e40b59008842a821be1531e6657baa"
+      url "https://github.com/rvben/yoobi-cli/releases/download/v0.1.5/yoobi-cli-v0.1.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9abc3bd478af49804f547a84ad1769930032e90bc39a6c373c9146f4f7801e7c"
     else
-      url "https://github.com/rvben/yoobi-cli/releases/download/v0.1.4/yoobi-cli-v0.1.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f707a42823c111c5e598169949c94dc2344611ad3dc4ff292d295d5de4e716f5"
+      url "https://github.com/rvben/yoobi-cli/releases/download/v0.1.5/yoobi-cli-v0.1.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b8fc3af8e8b80c511cbf7293c4099cb9be60dcc24cc8ca8140589cf947db932f"
     end
   end
 
