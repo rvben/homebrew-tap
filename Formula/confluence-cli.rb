@@ -5,25 +5,25 @@ class ConfluenceCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rvben/confluence-cli/releases/download/v0.1.43/confluence-cli-v0.1.43-aarch64-apple-darwin.tar.gz"
-      sha256 "eec52515e032eb2241e243308469e64deb82f0925fb2eb00bcb2595bbe1800bb"
+      url "https://github.com/rvben/confluence-cli/releases/download/v0.1.44/confluence-cli-v0.1.44-aarch64-apple-darwin.tar.gz"
+      sha256 "2a6e4b70ec091fe9d470518591d7e0be2c647770476f1f704a450958de517506"
     end
 
     on_intel do
-      url "https://github.com/rvben/confluence-cli/releases/download/v0.1.43/confluence-cli-v0.1.43-x86_64-apple-darwin.tar.gz"
-      sha256 "ca36b63723dbb757ec490d43909461c859d588b0d922d217fc441098068709ee"
+      url "https://github.com/rvben/confluence-cli/releases/download/v0.1.44/confluence-cli-v0.1.44-x86_64-apple-darwin.tar.gz"
+      sha256 "958988b3581114261af22722c170c7692bfdf1cc96b7ee6ffa907766478279ba"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rvben/confluence-cli/releases/download/v0.1.43/confluence-cli-v0.1.43-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e64c890c9b8263a7ca2b577b869a1a035e6c6278b157b1427f4583a55a771f94"
+      url "https://github.com/rvben/confluence-cli/releases/download/v0.1.44/confluence-cli-v0.1.44-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "99ad0a15c4c892ee62c59bcd9a2ce2adce5c58f2e6bb567ab386c759aaff09a1"
     end
 
     on_intel do
-      url "https://github.com/rvben/confluence-cli/releases/download/v0.1.43/confluence-cli-v0.1.43-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "563a2194857de8d5027784a002df86ca1ee47a8adfdfb368b27b063550820f14"
+      url "https://github.com/rvben/confluence-cli/releases/download/v0.1.44/confluence-cli-v0.1.44-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "eb350212aa017b10228a77404d1f467c78554c300fb90bec4a3700cc5c89b1ea"
     end
   end
 
