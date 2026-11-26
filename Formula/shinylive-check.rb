@@ -70,7 +70,8 @@ class ShinyliveCheck < Formula
     assert_match "usage:", shell_output("#{bin}/shinylive-check --help")
     system formula_opt_bin("python@3.14")/"python3.14", "-m", "pip",
            "--python=#{libexec}/bin/python", "check"
-    assert_match "Version #{resource("playwright").version}",
+    playwright_version = resource("playwright").version
+    assert_match "Version #{playwright_version}",
                  shell_output("#{libexec}/bin/playwright --version")
     system libexec/"bin/python", "-c", <<~PYTHON
       from playwright.sync_api import sync_playwright
