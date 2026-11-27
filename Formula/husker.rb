@@ -1,5 +1,5 @@
 class Husker < Formula
-  desc "MicroVM manager built on Firecracker (Linux) and Apple Virtualization.framework (macOS)"
+  desc "MicroVM manager for Firecracker (Linux) and Virtualization.framework (macOS)"
   homepage "https://github.com/rvben/husker"
   version "0.4.58"
   license "MIT"

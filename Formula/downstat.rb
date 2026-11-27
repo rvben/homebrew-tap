@@ -1,5 +1,5 @@
 class Downstat < Formula
-  desc "Downloads and latest version for your packages across crates.io, PyPI, npm and GitHub releases"
+  desc "Package downloads and latest versions on crates.io, PyPI, npm and GitHub"
   homepage "https://github.com/rvben/downstat"
   version "0.1.2"
   license "MIT"

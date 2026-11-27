@@ -1,5 +1,5 @@
 class Pakket < Formula
-  desc "Track shipments from the command line"
+  desc "Track shipments from the command-line"
   homepage "https://github.com/rvben/pakket"
   version "0.1.3"
   license "MIT"

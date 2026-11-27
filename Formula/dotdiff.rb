@@ -1,5 +1,5 @@
 class Dotdiff < Formula
-  desc "Semantic diff for JSON, YAML, TOML, and NDJSON: a structured, agent-friendly change-list instead of line noise."
+  desc "Semantic diff for JSON, YAML, TOML and NDJSON, as a structured change-list"
   homepage "https://github.com/rvben/dotdiff"
   version "0.1.1"
   license "MIT"

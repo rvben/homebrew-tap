@@ -1,5 +1,5 @@
 class YotoCli < Formula
-  desc "Manage Yoto Make Your Own playlists from the command line: sign in, upload audio, create and inspect content."
+  desc "Manage Yoto Make Your Own playlists from the command-line"
   homepage "https://github.com/rvben/yoto-cli"
   version "0.2.0"
   license "MIT"

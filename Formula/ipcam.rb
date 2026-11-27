@@ -1,5 +1,5 @@
 class Ipcam < Formula
-  desc "A CLI for managing IP cameras (Tapo, Reolink) via RTSP and vendor APIs"
+  desc "CLI for managing IP cameras (Tapo, Reolink) over RTSP and vendor APIs"
   homepage "https://github.com/rvben/ipcam"
   version "0.0.12"
   license "MIT"
@@ -15,8 +15,10 @@ class Ipcam < Formula
   end
 
   on_linux do
-    url "https://github.com/rvben/ipcam/releases/download/v#{version}/ipcam-linux-x86_64"
-    sha256 "b149121a9e200d2ac715125b2c261db62773b9889a5d1259affadb1b04f6002b"
+    on_intel do
+      url "https://github.com/rvben/ipcam/releases/download/v#{version}/ipcam-linux-x86_64"
+      sha256 "b149121a9e200d2ac715125b2c261db62773b9889a5d1259affadb1b04f6002b"
+    end
   end
 
   def install

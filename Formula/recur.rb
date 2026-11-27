@@ -1,5 +1,5 @@
 class Recur < Formula
-  desc "A human-friendly cron job manager"
+  desc "Human-friendly cron job manager"
   homepage "https://github.com/rvben/recur"
   version "0.1.2"
   license "MIT"

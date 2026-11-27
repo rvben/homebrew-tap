@@ -1,5 +1,5 @@
 class ConfluenceCli < Formula
-  desc "A CLI for reading, searching, syncing, and automating Confluence"
+  desc "CLI for reading, searching, syncing and automating Confluence"
   homepage "https://github.com/rvben/confluence-cli"
   license "MIT"
 

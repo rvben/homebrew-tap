@@ -1,5 +1,5 @@
 class YoobiCli < Formula
-  desc "Read and browse Yoobi timesheets from the command line"
+  desc "Read and browse Yoobi timesheets from the command-line"
   homepage "https://github.com/rvben/yoobi-cli"
   version "0.1.5"
   license "MIT"
