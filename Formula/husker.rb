@@ -1,26 +1,26 @@
 class Husker < Formula
   desc "MicroVM manager for Firecracker (Linux) and Virtualization.framework (macOS)"
   homepage "https://github.com/rvben/husker"
-  version "0.4.58"
+  version "0.4.59"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/husker/releases/download/v0.4.58/husker-v0.4.58-aarch64-apple-darwin.tar.gz"
-      sha256 "dcccd6f045d0dcbc5f42fbc1aa914eec84b9290e4b9390e3fce7b8b802e8463a"
+      url "https://github.com/rvben/husker/releases/download/v0.4.59/husker-v0.4.59-aarch64-apple-darwin.tar.gz"
+      sha256 "97f57b75e02b31df168ff2c3ec817911d236066f17db0915854b6ff65af7621a"
     else
-      url "https://github.com/rvben/husker/releases/download/v0.4.58/husker-v0.4.58-x86_64-apple-darwin.tar.gz"
-      sha256 "90348eb2e37347d2875260df3cbbfdbcc7cf9d4de6562dff06f169e77f3d0682"
+      url "https://github.com/rvben/husker/releases/download/v0.4.59/husker-v0.4.59-x86_64-apple-darwin.tar.gz"
+      sha256 "8f7fed5540022d3a62f8c3686926e1cf1c4d0d626a07f903b9884d6e91c4b827"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/husker/releases/download/v0.4.58/husker-v0.4.58-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a3883ba7b94eec9652ec7a2ebd318a254935cdd54ead629819040bb364ff5764"
+      url "https://github.com/rvben/husker/releases/download/v0.4.59/husker-v0.4.59-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d337a6215a87087aafa7a78afd0e33cbb4ada887741436b55c2760e9f38ffabb"
     else
-      url "https://github.com/rvben/husker/releases/download/v0.4.58/husker-v0.4.58-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "320b9054b2808a3c6157d461776c91ae04ace4c3acff2d9bdae33369c15b8167"
+      url "https://github.com/rvben/husker/releases/download/v0.4.59/husker-v0.4.59-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "06836872bb66e2e37fc2ef3d9b730367b17987099c58b4a72520547bf21bc9d4"
     end
   end
 
