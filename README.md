@@ -105,10 +105,25 @@ of the formula test.
 
 A daily workflow prepares a review branch and writes its comparison link in the
 Actions summary. It explicitly dispatches native CI for that branch. A maintainer
-integrates it after the checks pass, then deletes the review branch (especially
-when squashing). While an unmerged review branch exists, later runs wait.
-For a newly published Vership release, run **Update published releases** manually
-to start this process immediately, or let the daily schedule pick it up.
+integrates it after the checks pass, then deletes the review branch. While an
+unmerged review branch exists, later runs fail and update nothing, so integrate
+promptly. After publishing a Vership release, start the process at once instead
+of waiting for the schedule:
+
+```sh
+gh workflow run update.yml -R rvben/homebrew-tap   # prints the run's URL
+tarry gh run <update-run-id> -R rvben/homebrew-tap # review branch ready
+python3 scripts/integrate_review.py --dry-run   # names the CI run to wait for
+tarry gh run <ci-run-id> -R rvben/homebrew-tap --timeout 90m
+python3 scripts/integrate_review.py             # fast-forward main, delete the branch
+```
+
+When the update run reports all formulas current, there is nothing to integrate.
+
+`integrate_review.py` fast-forwards main only to a branch whose commits come from
+the workflow, touch nothing but formulas and `packaging/versions.json`, and whose
+latest Homebrew CI run passed "All Homebrew checks"; anything else it refuses
+with the reason. `--dry-run` checks without changing anything.
 
 Vership's template accepts a `revision` in its version pin for a packaging-only
 rebuild. Refreshing the same version preserves it; a new upstream version resets
