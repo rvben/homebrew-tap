@@ -1,26 +1,26 @@
 class SharepointCli < Formula
   desc "Manage SharePoint sites, libraries, and files"
   homepage "https://github.com/rvben/sharepoint-cli"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.4/sharepoint-v0.1.4-aarch64-apple-darwin.tar.gz"
-      sha256 "3ce7f29e53db949920f07dcb128604ad85f0f3fab7ffc4c94fdcb258dd55c5da"
+      url "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.5/sharepoint-v0.1.5-aarch64-apple-darwin.tar.gz"
+      sha256 "d435202b29cf8534dfe2f71aa58eaa2b93cf8eeef6fe37cef589dc583051b462"
     else
-      url "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.4/sharepoint-v0.1.4-x86_64-apple-darwin.tar.gz"
-      sha256 "43f675a4d1dd7b73825609e036678eb8130abd23409de33842347c4312a7c469"
+      url "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.5/sharepoint-v0.1.5-x86_64-apple-darwin.tar.gz"
+      sha256 "db7da29473f55dd57bb6ce504795fb5d909072b41b71c866f46cae707dcb25b5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.4/sharepoint-v0.1.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9cb25f8630a261d852270370f663b706ce74d4b52bb4e68f308c91c117ca1cd7"
+      url "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.5/sharepoint-v0.1.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5bda2369f34f7a294eb15727d0f8c00eb0c88def88b8e1329ad9274f911b9278"
     else
-      url "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.4/sharepoint-v0.1.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ff358a1b07a40698c69be1a99840707ead6c323218bfa1ffbfcfbfb3e2295843"
+      url "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.5/sharepoint-v0.1.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "aabb113124fea91cf7617965d6af077ddc85a597e9cd707b65815f6c5e2118ff"
     end
   end
 
