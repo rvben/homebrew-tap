@@ -1,16 +1,16 @@
 class ServicenowCli < Formula
   desc "Manage ServiceNow records and workflows"
   homepage "https://github.com/rvben/servicenow-cli"
-  version "0.6.4"
+  version "0.6.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/servicenow-cli/releases/download/v0.6.4/servicenow-cli-v0.6.4-aarch64-apple-darwin.tar.gz"
-      sha256 "bf17b255b79d7f7d15037f4d1218cd9ee1fb42f80aee8049859ade2066f84b13"
+      url "https://github.com/rvben/servicenow-cli/releases/download/v0.6.5/servicenow-cli-v0.6.5-aarch64-apple-darwin.tar.gz"
+      sha256 "2244628a99e49343dee478fc3d0e3b6b698b61b1ddaecd1387e39ddc15be48cc"
     else
-      url "https://github.com/rvben/servicenow-cli/releases/download/v0.6.4/servicenow-cli-v0.6.4-x86_64-apple-darwin.tar.gz"
-      sha256 "774037861fb8e714517a6a8dcdbd6e65a75e9718ec5095d11bbd2acf18c84506"
+      url "https://github.com/rvben/servicenow-cli/releases/download/v0.6.5/servicenow-cli-v0.6.5-x86_64-apple-darwin.tar.gz"
+      sha256 "643a2c97e22b869b635c4b8bbd21a4ebe4375fc68952a153eccfb5bebb8a935e"
     end
   end
 
@@ -18,12 +18,12 @@ class ServicenowCli < Formula
     depends_on "rust" => :build
 
     on_arm do
-      url "https://static.crates.io/crates/servicenow-cli/servicenow-cli-0.6.4.crate"
-      sha256 "d22883d6da6a280e7a14f76f27de306b4637595872b89a10769ef300d225aa24"
+      url "https://static.crates.io/crates/servicenow-cli/servicenow-cli-0.6.5.crate"
+      sha256 "c94a270db38a4b4f875d4855be6a4dd880a012c7b924255db445332823692ed1"
     end
     on_intel do
-      url "https://static.crates.io/crates/servicenow-cli/servicenow-cli-0.6.4.crate"
-      sha256 "d22883d6da6a280e7a14f76f27de306b4637595872b89a10769ef300d225aa24"
+      url "https://static.crates.io/crates/servicenow-cli/servicenow-cli-0.6.5.crate"
+      sha256 "c94a270db38a4b4f875d4855be6a4dd880a012c7b924255db445332823692ed1"
     end
   end
 
