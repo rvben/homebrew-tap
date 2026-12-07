@@ -1,26 +1,26 @@
 class Upd < Formula
   desc "Update dependencies across package ecosystems"
   homepage "https://github.com/rvben/upd"
-  version "0.18.8"
+  version "0.18.10"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/upd/releases/download/v0.18.8/upd-v0.18.8-aarch64-apple-darwin.tar.gz"
-      sha256 "e50566f66c34ddf76e937df82499c168035c0791dbe48497142e5652dc96ca44"
+      url "https://github.com/rvben/upd/releases/download/v0.18.10/upd-v0.18.10-aarch64-apple-darwin.tar.gz"
+      sha256 "ee0bd6f23cdd8a3723456e0242b126af8ad0fe30371d12accbc3a0a43a4a3b1a"
     else
-      url "https://github.com/rvben/upd/releases/download/v0.18.8/upd-v0.18.8-x86_64-apple-darwin.tar.gz"
-      sha256 "29f1a62e7422801065f27d9a95a34cd3bbe7d59aa3e3a6ac100ff2d51cd1976e"
+      url "https://github.com/rvben/upd/releases/download/v0.18.10/upd-v0.18.10-x86_64-apple-darwin.tar.gz"
+      sha256 "052da80be882609779e3b21c28b34e44763596d993ed7be71a3feaa45bdc4aea"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/upd/releases/download/v0.18.8/upd-v0.18.8-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "059bd89ba70829a52efb5a4c446ab28d15eeca767c26a5992806c175748b1401"
+      url "https://github.com/rvben/upd/releases/download/v0.18.10/upd-v0.18.10-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e5536357fae04c42f1fc0bc058f0887bac278e479fdcf69785d9e5ae9599cab7"
     else
-      url "https://github.com/rvben/upd/releases/download/v0.18.8/upd-v0.18.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7cee73192a6a4c6bc6740554a4069e3b87717a77b59f97c173c2ea5f03361ecd"
+      url "https://github.com/rvben/upd/releases/download/v0.18.10/upd-v0.18.10-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4b650e271aafc865a5f30e8ab90a8c8686e8cd642b5263435eed920e43652297"
     end
   end
 

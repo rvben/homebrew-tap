@@ -1,16 +1,16 @@
 class TeamsCli < Formula
   desc "Manage Microsoft Teams from the terminal"
   homepage "https://github.com/rvben/teams-cli"
-  version "0.2.6"
+  version "0.2.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/teams-cli/releases/download/v0.2.6/teams-cli-v0.2.6-aarch64-apple-darwin.tar.gz"
-      sha256 "7d5d0d6ae1a46cd2f8168a8ed35c6768cb3a31ec3f8ec25c56d47fbdab2b3e00"
+      url "https://github.com/rvben/teams-cli/releases/download/v0.2.8/teams-cli-v0.2.8-aarch64-apple-darwin.tar.gz"
+      sha256 "8d0f8d38e3fa78b0511e9eba42d45d99cc73203d35ce25db9a244e8f4697efce"
     else
-      url "https://github.com/rvben/teams-cli/releases/download/v0.2.6/teams-cli-v0.2.6-x86_64-apple-darwin.tar.gz"
-      sha256 "2ea305293fb7c92c1ed8d78a2ffbd36eb8cb7931574d73a30e087009d68b00d0"
+      url "https://github.com/rvben/teams-cli/releases/download/v0.2.8/teams-cli-v0.2.8-x86_64-apple-darwin.tar.gz"
+      sha256 "66acae217d9683ace9c85469044e286e37e39c4de50a0f0a18d6bd5153462c7b"
     end
   end
 
@@ -19,12 +19,12 @@ class TeamsCli < Formula
     depends_on "rust" => :build
 
     on_arm do
-      url "https://static.crates.io/crates/teams-cli/teams-cli-0.2.6.crate"
-      sha256 "c2f510bf6be73611506b639d35da59f09f440a96a03cb71d04d429a1aa8d1a4c"
+      url "https://static.crates.io/crates/teams-cli/teams-cli-0.2.8.crate"
+      sha256 "4f4945acd046f98203aff39225c41297aea08865aafa06e6f63c4a450ffa402a"
     end
     on_intel do
-      url "https://static.crates.io/crates/teams-cli/teams-cli-0.2.6.crate"
-      sha256 "c2f510bf6be73611506b639d35da59f09f440a96a03cb71d04d429a1aa8d1a4c"
+      url "https://static.crates.io/crates/teams-cli/teams-cli-0.2.8.crate"
+      sha256 "4f4945acd046f98203aff39225c41297aea08865aafa06e6f63c4a450ffa402a"
     end
   end
 

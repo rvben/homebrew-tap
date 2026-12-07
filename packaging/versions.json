@@ -38,61 +38,61 @@
     }
   },
   "sharepoint-cli": {
-    "version": "0.1.8",
+    "version": "0.1.9",
     "sources": {
       "mac_arm": {
-        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.8/sharepoint-v0.1.8-aarch64-apple-darwin.tar.gz",
-        "sha256": "47940837a1be2e443394779382369b741a3010909b653563c2e9b457cddb5580"
+        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.9/sharepoint-v0.1.9-aarch64-apple-darwin.tar.gz",
+        "sha256": "2f7f91ad977b69a0ae109edfd9870da234c03144f110e737ca799968c0b8b2a9"
       },
       "mac_intel": {
-        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.8/sharepoint-v0.1.8-x86_64-apple-darwin.tar.gz",
-        "sha256": "a24d356ae1f22b826fcf254e0e37581e62e7ad89993b2bb51ca947b9bbe1d5de"
+        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.9/sharepoint-v0.1.9-x86_64-apple-darwin.tar.gz",
+        "sha256": "c2e3952f5b853b82425e01817bfbab8ddfaf16e0f7ea3a10c1c29c71ffb7b90b"
       },
       "linux_arm": {
-        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.8/sharepoint-v0.1.8-aarch64-unknown-linux-gnu.tar.gz",
-        "sha256": "0ba02ef564763702daa5bbc944a61a9862b53809b25d9f39dd53bb53bedfc48c"
+        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.9/sharepoint-v0.1.9-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "29e1e2709b56a45f9490b80ef66e8b21c66ad2cd07285de2c1d5f9a993af8c51"
       },
       "linux_intel": {
-        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.8/sharepoint-v0.1.8-x86_64-unknown-linux-gnu.tar.gz",
-        "sha256": "126d13adba3ecb8bfef9567b2c08b8d78c416fdfc5fe53c15db8c26b12e32d48"
+        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.9/sharepoint-v0.1.9-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "c6559cb126b2ad4c66fe307ca47f79ddf7b7b68b2aba2291a8002a51dec01482"
       }
     }
   },
   "teams-cli": {
-    "version": "0.2.6",
+    "version": "0.2.8",
     "sources": {
       "mac_arm": {
-        "url": "https://github.com/rvben/teams-cli/releases/download/v0.2.6/teams-cli-v0.2.6-aarch64-apple-darwin.tar.gz",
-        "sha256": "7d5d0d6ae1a46cd2f8168a8ed35c6768cb3a31ec3f8ec25c56d47fbdab2b3e00"
+        "url": "https://github.com/rvben/teams-cli/releases/download/v0.2.8/teams-cli-v0.2.8-aarch64-apple-darwin.tar.gz",
+        "sha256": "8d0f8d38e3fa78b0511e9eba42d45d99cc73203d35ce25db9a244e8f4697efce"
       },
       "mac_intel": {
-        "url": "https://github.com/rvben/teams-cli/releases/download/v0.2.6/teams-cli-v0.2.6-x86_64-apple-darwin.tar.gz",
-        "sha256": "2ea305293fb7c92c1ed8d78a2ffbd36eb8cb7931574d73a30e087009d68b00d0"
+        "url": "https://github.com/rvben/teams-cli/releases/download/v0.2.8/teams-cli-v0.2.8-x86_64-apple-darwin.tar.gz",
+        "sha256": "66acae217d9683ace9c85469044e286e37e39c4de50a0f0a18d6bd5153462c7b"
       },
       "linux_source": {
-        "url": "https://static.crates.io/crates/teams-cli/teams-cli-0.2.6.crate",
-        "sha256": "c2f510bf6be73611506b639d35da59f09f440a96a03cb71d04d429a1aa8d1a4c"
+        "url": "https://static.crates.io/crates/teams-cli/teams-cli-0.2.8.crate",
+        "sha256": "4f4945acd046f98203aff39225c41297aea08865aafa06e6f63c4a450ffa402a"
       }
     }
   },
   "upd": {
-    "version": "0.18.8",
+    "version": "0.18.10",
     "sources": {
       "mac_arm": {
-        "url": "https://github.com/rvben/upd/releases/download/v0.18.8/upd-v0.18.8-aarch64-apple-darwin.tar.gz",
-        "sha256": "e50566f66c34ddf76e937df82499c168035c0791dbe48497142e5652dc96ca44"
+        "url": "https://github.com/rvben/upd/releases/download/v0.18.10/upd-v0.18.10-aarch64-apple-darwin.tar.gz",
+        "sha256": "ee0bd6f23cdd8a3723456e0242b126af8ad0fe30371d12accbc3a0a43a4a3b1a"
       },
       "mac_intel": {
-        "url": "https://github.com/rvben/upd/releases/download/v0.18.8/upd-v0.18.8-x86_64-apple-darwin.tar.gz",
-        "sha256": "29f1a62e7422801065f27d9a95a34cd3bbe7d59aa3e3a6ac100ff2d51cd1976e"
+        "url": "https://github.com/rvben/upd/releases/download/v0.18.10/upd-v0.18.10-x86_64-apple-darwin.tar.gz",
+        "sha256": "052da80be882609779e3b21c28b34e44763596d993ed7be71a3feaa45bdc4aea"
       },
       "linux_arm": {
-        "url": "https://github.com/rvben/upd/releases/download/v0.18.8/upd-v0.18.8-aarch64-unknown-linux-gnu.tar.gz",
-        "sha256": "059bd89ba70829a52efb5a4c446ab28d15eeca767c26a5992806c175748b1401"
+        "url": "https://github.com/rvben/upd/releases/download/v0.18.10/upd-v0.18.10-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "e5536357fae04c42f1fc0bc058f0887bac278e479fdcf69785d9e5ae9599cab7"
       },
       "linux_intel": {
-        "url": "https://github.com/rvben/upd/releases/download/v0.18.8/upd-v0.18.8-x86_64-unknown-linux-gnu.tar.gz",
-        "sha256": "7cee73192a6a4c6bc6740554a4069e3b87717a77b59f97c173c2ea5f03361ecd"
+        "url": "https://github.com/rvben/upd/releases/download/v0.18.10/upd-v0.18.10-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "4b650e271aafc865a5f30e8ab90a8c8686e8cd642b5263435eed920e43652297"
       }
     }
   },
