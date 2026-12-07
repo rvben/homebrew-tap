@@ -38,23 +38,23 @@
     }
   },
   "sharepoint-cli": {
-    "version": "0.1.9",
+    "version": "0.1.10",
     "sources": {
       "mac_arm": {
-        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.9/sharepoint-v0.1.9-aarch64-apple-darwin.tar.gz",
-        "sha256": "2f7f91ad977b69a0ae109edfd9870da234c03144f110e737ca799968c0b8b2a9"
+        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.10/sharepoint-v0.1.10-aarch64-apple-darwin.tar.gz",
+        "sha256": "aae2c0e0eeee877884c164775d8a26be0215b4fe97c77fd614eebe206ceea910"
       },
       "mac_intel": {
-        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.9/sharepoint-v0.1.9-x86_64-apple-darwin.tar.gz",
-        "sha256": "c2e3952f5b853b82425e01817bfbab8ddfaf16e0f7ea3a10c1c29c71ffb7b90b"
+        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.10/sharepoint-v0.1.10-x86_64-apple-darwin.tar.gz",
+        "sha256": "7a7c939a1df4d16200f17a3321224a226529091e6aa251bb8943c4d13a65ae43"
       },
       "linux_arm": {
-        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.9/sharepoint-v0.1.9-aarch64-unknown-linux-gnu.tar.gz",
-        "sha256": "29e1e2709b56a45f9490b80ef66e8b21c66ad2cd07285de2c1d5f9a993af8c51"
+        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.10/sharepoint-v0.1.10-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "6fb6334976a50e2ca6cde47469f88cfba8ff7904939bfa2dbf29b7c8b9e859d3"
       },
       "linux_intel": {
-        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.9/sharepoint-v0.1.9-x86_64-unknown-linux-gnu.tar.gz",
-        "sha256": "c6559cb126b2ad4c66fe307ca47f79ddf7b7b68b2aba2291a8002a51dec01482"
+        "url": "https://github.com/rvben/sharepoint-cli/releases/download/v0.1.10/sharepoint-v0.1.10-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "7228cde85788dae2561dcc6fd9f7da11e130247cf9bc233cdf69940ca4966599"
       }
     }
   },
