@@ -48,6 +48,13 @@ class ShinyliveCheck < Formula
   end
 
   def install
+    # greenlet is compiled here. For a CPU the system compiler does not know,
+    # -march=native resolves to a feature list that includes pointer
+    # authentication, and the extension then dies on import with an illegal
+    # instruction. The baseline architecture runs on every arm64 CPU.
+    if OS.linux? && Hardware::CPU.arm?
+      ENV["HOMEBREW_OPTFLAGS"] = Hardware::CPU.optimization_flags.fetch(Hardware.oldest_cpu)
+    end
     venv = virtualenv_create(libexec, "python3.14", system_site_packages: false)
     resources.reject { |r| r.name == "playwright" }.each { |r| venv.pip_install r }
     resource("playwright").stage do

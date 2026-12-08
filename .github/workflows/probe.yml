@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        attempt: [1, 2, 3, 4, 5, 6]
+        attempt: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 30
     env:
@@ -44,33 +44,8 @@ jobs:
           if brew help trust >/dev/null 2>&1; then brew trust local/probe; fi
           cp Formula/shinylive-check.rb "$(brew --repository local/probe)/Formula/"
           brew install --formula --build-from-source --skip-link local/probe/shinylive-check
+          grep -rhoE -- '-m(arch|cpu|tune)=[^ "]+' "$HOME/.cache/Homebrew/Logs/shinylive-check" | sort | uniq -c
           python="$(brew --prefix)/opt/shinylive-check/libexec/bin/python"
-          set +e
           "$python" -X faulthandler -c 'import greenlet; print("greenlet imported", greenlet.__version__)'
-          echo "native import exit=$?"
           "$(brew --prefix)/opt/shinylive-check/bin/shinylive-check" --version
-          echo "native cli exit=$?"
-          so="$(find "$(brew --prefix)/Cellar/shinylive-check" -name '_greenlet*.so' | head -1)"
-          echo "extension: $so"
-          grep -rhoE -- '-m(arch|cpu|tune)=[^ "]+' "$HOME/.cache/Homebrew/Logs/shinylive-check" 2>/dev/null | sort | uniq -c
-          sudo apt-get install -y -qq gdb >/dev/null 2>&1
-          gdb -batch -ex run -ex bt -ex 'x/4i $pc' -ex 'info sharedlibrary' \
-            --args "$python" -c 'import greenlet' 2>&1 | tail -40
-          objdump -d "$so" | grep -cE '\b(z[0-9]+|p[0-9]+)\.' | sed 's/^/scalable-register instruction lines: /'
-          exit 0
-      - name: Rebuild for the baseline architecture and run it
-        env:
-          HOMEBREW_ARCH: armv8-a
-        run: |
-          set -x
-          brew uninstall --force --ignore-dependencies local/probe/shinylive-check
-          brew install --formula --build-from-source --skip-link local/probe/shinylive-check
-          python="$(brew --prefix)/opt/shinylive-check/libexec/bin/python"
-          set +e
-          "$python" -X faulthandler -c 'import greenlet; print("greenlet imported", greenlet.__version__)'
-          echo "baseline import exit=$?"
-          "$(brew --prefix)/opt/shinylive-check/bin/shinylive-check" --version
-          echo "baseline cli exit=$?"
-          so="$(find "$(brew --prefix)/Cellar/shinylive-check" -name '_greenlet*.so' | head -1)"
-          objdump -d "$so" | grep -cE '\b(z[0-9]+|p[0-9]+)\.' | sed 's/^/scalable-register instruction lines: /'
-          exit 0
+          brew test --force local/probe/shinylive-check
