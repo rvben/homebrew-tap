@@ -1,0 +1,76 @@
+name: Runner CPU probe
+
+# Temporary diagnosis of an "Illegal instruction" in a source-built Python
+# extension on the Linux arm runner. Dispatch only.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        attempt: [1, 2, 3, 4, 5, 6]
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+      HOMEBREW_NO_INSTALL_CLEANUP: '1'
+      HOMEBREW_NO_AUTOREMOVE: '1'
+      HOMEBREW_NO_ANALYTICS: '1'
+      HOMEBREW_NO_ENV_HINTS: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Describe the CPU and the compiler's idea of native
+        run: |
+          lscpu | grep -E 'Model name|Vendor ID|Model:|Stepping|CPU\(s\):' || true
+          grep -m1 -E '^CPU part' /proc/cpuinfo || true
+          grep -m1 -E '^Features' /proc/cpuinfo || true
+          uname -r
+          for cc in gcc g++; do
+            "$cc" --version | head -1
+            echo | "$cc" -march=native -E -v - 2>&1 | grep -E 'cc1|cc1plus' || true
+          done
+      - uses: Homebrew/actions/setup-homebrew@d482da0e602890d3160aade42e72c8556103bf04
+      - name: Build the formula as CI does and run it
+        run: |
+          set -x
+          brew tap-new --no-git local/probe
+          if brew help trust >/dev/null 2>&1; then brew trust local/probe; fi
+          cp Formula/shinylive-check.rb "$(brew --repository local/probe)/Formula/"
+          brew install --formula --build-from-source --skip-link local/probe/shinylive-check
+          python="$(brew --prefix)/opt/shinylive-check/libexec/bin/python"
+          set +e
+          "$python" -X faulthandler -c 'import greenlet; print("greenlet imported", greenlet.__version__)'
+          echo "native import exit=$?"
+          "$(brew --prefix)/opt/shinylive-check/bin/shinylive-check" --version
+          echo "native cli exit=$?"
+          so="$(find "$(brew --prefix)/Cellar/shinylive-check" -name '_greenlet*.so' | head -1)"
+          echo "extension: $so"
+          grep -rhoE -- '-m(arch|cpu|tune)=[^ "]+' "$HOME/.cache/Homebrew/Logs/shinylive-check" 2>/dev/null | sort | uniq -c
+          sudo apt-get install -y -qq gdb >/dev/null 2>&1
+          gdb -batch -ex run -ex bt -ex 'x/4i $pc' -ex 'info sharedlibrary' \
+            --args "$python" -c 'import greenlet' 2>&1 | tail -40
+          objdump -d "$so" | grep -cE '\b(z[0-9]+|p[0-9]+)\.' | sed 's/^/scalable-register instruction lines: /'
+          exit 0
+      - name: Rebuild for the baseline architecture and run it
+        env:
+          HOMEBREW_ARCH: armv8-a
+        run: |
+          set -x
+          brew uninstall --force --ignore-dependencies local/probe/shinylive-check
+          brew install --formula --build-from-source --skip-link local/probe/shinylive-check
+          python="$(brew --prefix)/opt/shinylive-check/libexec/bin/python"
+          set +e
+          "$python" -X faulthandler -c 'import greenlet; print("greenlet imported", greenlet.__version__)'
+          echo "baseline import exit=$?"
+          "$(brew --prefix)/opt/shinylive-check/bin/shinylive-check" --version
+          echo "baseline cli exit=$?"
+          so="$(find "$(brew --prefix)/Cellar/shinylive-check" -name '_greenlet*.so' | head -1)"
+          objdump -d "$so" | grep -cE '\b(z[0-9]+|p[0-9]+)\.' | sed 's/^/scalable-register instruction lines: /'
+          exit 0
