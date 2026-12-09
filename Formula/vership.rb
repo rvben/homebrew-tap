@@ -1,16 +1,16 @@
 class Vership < Formula
   desc "Multi-target release orchestrator"
   homepage "https://github.com/rvben/vership"
-  version "0.5.35"
+  version "0.5.36"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/vership/releases/download/v0.5.35/vership-v0.5.35-aarch64-apple-darwin.tar.gz"
-      sha256 "f4babd3f2a439cdc3189a0849edd8937fea2d93d0f1783b23dc2f8bdf777f420"
+      url "https://github.com/rvben/vership/releases/download/v0.5.36/vership-v0.5.36-aarch64-apple-darwin.tar.gz"
+      sha256 "e3cd78618e7b4513a66108e142013f64854e212d3849494e653eb73b11a32330"
     else
-      url "https://github.com/rvben/vership/releases/download/v0.5.35/vership-v0.5.35-x86_64-apple-darwin.tar.gz"
-      sha256 "db9beb896964ff4fc7d3ae9f9d179b60f08088a824de62efbd128d9f9af3bd26"
+      url "https://github.com/rvben/vership/releases/download/v0.5.36/vership-v0.5.36-x86_64-apple-darwin.tar.gz"
+      sha256 "b809f89984cf883dcc1ef4a15f2d90f9e19120e444f03fa3b878d5f0c990356b"
     end
   end
 
@@ -18,12 +18,12 @@ class Vership < Formula
     depends_on "rust" => :build
 
     on_arm do
-      url "https://static.crates.io/crates/vership/vership-0.5.35.crate"
-      sha256 "216671e087a44844e2ee97c65adced033af8bc1fdee03f6e39eea3faf8957fad"
+      url "https://static.crates.io/crates/vership/vership-0.5.36.crate"
+      sha256 "ad65fb686d7ecb4e6f048e12e2ee634036080d18da036ad9b6a9b91a2ea9fbb7"
     end
     on_intel do
-      url "https://static.crates.io/crates/vership/vership-0.5.35.crate"
-      sha256 "216671e087a44844e2ee97c65adced033af8bc1fdee03f6e39eea3faf8957fad"
+      url "https://static.crates.io/crates/vership/vership-0.5.36.crate"
+      sha256 "ad65fb686d7ecb4e6f048e12e2ee634036080d18da036ad9b6a9b91a2ea9fbb7"
     end
   end
 
