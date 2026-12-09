@@ -21,19 +21,19 @@
     }
   },
   "servicenow-cli": {
-    "version": "0.6.9",
+    "version": "0.6.10",
     "sources": {
       "mac_arm": {
-        "url": "https://github.com/rvben/servicenow-cli/releases/download/v0.6.9/servicenow-cli-v0.6.9-aarch64-apple-darwin.tar.gz",
-        "sha256": "9abd13b08188657f9e69635bb45f8352790a14298827f978c5ff6d5387d89255"
+        "url": "https://github.com/rvben/servicenow-cli/releases/download/v0.6.10/servicenow-cli-v0.6.10-aarch64-apple-darwin.tar.gz",
+        "sha256": "7cdcca4175028be9e64c89f9494acd6515d2e51b444f8e260d30a798f23f6a5d"
       },
       "mac_intel": {
-        "url": "https://github.com/rvben/servicenow-cli/releases/download/v0.6.9/servicenow-cli-v0.6.9-x86_64-apple-darwin.tar.gz",
-        "sha256": "7b7579c8447ba328c6d033e3fd43928b614689ca7effb9fcee93ec58fd9d944f"
+        "url": "https://github.com/rvben/servicenow-cli/releases/download/v0.6.10/servicenow-cli-v0.6.10-x86_64-apple-darwin.tar.gz",
+        "sha256": "5a989f3d0c9853403f459dd6e579fc90fb2b7a9b4455015ed3f503a1248f1073"
       },
       "linux_source": {
-        "url": "https://static.crates.io/crates/servicenow-cli/servicenow-cli-0.6.9.crate",
-        "sha256": "bc546002f4b14b6879aba8b03c2b6f7e2a8ad24a42be611e2c1fe7890c1af110"
+        "url": "https://static.crates.io/crates/servicenow-cli/servicenow-cli-0.6.10.crate",
+        "sha256": "181aa363b67fcb008ffb37f05e1bcadf8a8ad5305ce7be199a44b19cd1607532"
       }
     }
   },
