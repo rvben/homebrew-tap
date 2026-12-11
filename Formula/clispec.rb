@@ -1,26 +1,26 @@
 class Clispec < Formula
   desc "Score CLI tools against The CLI Spec"
   homepage "https://github.com/rvben/clispec-cli"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/clispec-cli/releases/download/v0.3.1/clispec-v0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "53abffbcc65a30a128a41b11f3cd6fec1ba835b746999940c41e601057bf0af2"
+      url "https://github.com/rvben/clispec-cli/releases/download/v0.3.2/clispec-v0.3.2-aarch64-apple-darwin.tar.gz"
+      sha256 "c982f3828fdc6f407f780e55f5504d61d42ba8c76150485b098533121e2045df"
     else
-      url "https://github.com/rvben/clispec-cli/releases/download/v0.3.1/clispec-v0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "3dded9fcc4c20d3dff722ad0ab4a51a37ea3f2e69516f84c6aa36991c7a3bc50"
+      url "https://github.com/rvben/clispec-cli/releases/download/v0.3.2/clispec-v0.3.2-x86_64-apple-darwin.tar.gz"
+      sha256 "7dd0590a74aa3e0a0c3f260c456c197dd29ec65cb752d9dfbeddabebabe82391"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/clispec-cli/releases/download/v0.3.1/clispec-v0.3.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "93c681db83bb6fd0a56f64971ff41821875625f69c82af5479d0c2112a950f54"
+      url "https://github.com/rvben/clispec-cli/releases/download/v0.3.2/clispec-v0.3.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3f11407965861a226f7c4a2518b2900c2f1bbfb85816f43f0b8ba1ce1ade5d29"
     else
-      url "https://github.com/rvben/clispec-cli/releases/download/v0.3.1/clispec-v0.3.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "780664e40368ee4e78628a686e4b4f2d7f31de370656e2c8fce43fd07deb232a"
+      url "https://github.com/rvben/clispec-cli/releases/download/v0.3.2/clispec-v0.3.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "99b8bd4c805b47c315f2c750680b04b6b2733263bd4fc892b8c4759a58e748f7"
     end
   end
 
