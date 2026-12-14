@@ -1,26 +1,26 @@
 class JiraCli < Formula
   desc "CLI for Jira"
   homepage "https://github.com/rvben/jira-cli"
-  version "0.4.24"
+  version "0.4.25"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/jira-cli/releases/download/v0.4.24/jira-cli-v0.4.24-aarch64-apple-darwin.tar.gz"
-      sha256 "5815f50c0228d2e3e0b59d4b568740eae2ec204292d273879b74c6cafbb186d5"
+      url "https://github.com/rvben/jira-cli/releases/download/v0.4.25/jira-cli-v0.4.25-aarch64-apple-darwin.tar.gz"
+      sha256 "ef5dbcfc57b8bcbbd483dff37f59330899bc349cdd11f6fbcc0a9bee1fc91d65"
     else
-      url "https://github.com/rvben/jira-cli/releases/download/v0.4.24/jira-cli-v0.4.24-x86_64-apple-darwin.tar.gz"
-      sha256 "acfe151f44916c12a73e774e74c11f2dad43db2c9ba32748c6a30014ff67d34c"
+      url "https://github.com/rvben/jira-cli/releases/download/v0.4.25/jira-cli-v0.4.25-x86_64-apple-darwin.tar.gz"
+      sha256 "b40f95582464e4375942a60a60f53362262a66861b37fe351caa756bde32f1ab"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/jira-cli/releases/download/v0.4.24/jira-cli-v0.4.24-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "01ebcf6c44a1c40b3fbc438dd7ba69fcdb2939b7403d8690ad9ed734b37eca61"
+      url "https://github.com/rvben/jira-cli/releases/download/v0.4.25/jira-cli-v0.4.25-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4c7a2fb1c237c89e4d6ae5d7ccf6d090cea81b0168ac6a2a243c236dd520b312"
     else
-      url "https://github.com/rvben/jira-cli/releases/download/v0.4.24/jira-cli-v0.4.24-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "78ccb76c078b76ff91498ff96ad93337bf2ad9c8df0fecc3c36e87c4c0fd7e0a"
+      url "https://github.com/rvben/jira-cli/releases/download/v0.4.25/jira-cli-v0.4.25-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "da7ae9797e56693555e7a75b9aef726e13f775ae7f90a06c5ff050572171b283"
     end
   end
 
