@@ -216,7 +216,9 @@ def build(stage):
     parent_names = {item["name"] for item in parent}
     names = [item["name"] for item in items if item["name"] not in parent_names]
     before = installed_versions()
-    checked("brew", "install", "--formula", *names)
+    # The runner image ships its own files in the prefix, such as a framework
+    # Python's bin links, and a formula that cannot link fails the install.
+    checked("brew", "install", "--formula", "--overwrite", *names)
     after = installed_versions()
     unexpected = {name for name in set(before) | set(after)
                   if before.get(name) != after.get(name)} - set(names)

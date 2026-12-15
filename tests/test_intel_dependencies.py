@@ -153,6 +153,31 @@ class IntelCacheTests(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, "missing producer"):
                         cache.inspect_cache(plan, "rust")
 
+    def test_build_installs_only_new_formulae_over_files_already_in_the_prefix(self):
+        parent = {"name": "cmake", "version": "1", "keg_only": False}
+        added = {"name": "llvm", "version": "2", "keg_only": True}
+        plan = {"context": {}, "stages": {
+            "foundation": {"key": "foundation-key", "formulae": [parent]},
+            "llvm": {"key": "llvm-key", "formulae": [parent, added]}}}
+        with tempfile.TemporaryDirectory() as temp:
+            cellar, folder, output = Path(temp) / "Cellar", Path(temp) / "cache", Path(temp) / "output"
+            for item in (parent, added):
+                keg = cellar / item["name"] / item["version"]
+                keg.mkdir(parents=True)
+                (keg / "INSTALL_RECEIPT.json").write_text("{}")
+            with patch.object(cache, "CACHE", folder), patch.object(cache, "require_runner"), \
+                    patch.object(cache, "load_plan", return_value=plan), \
+                    patch.object(cache, "verify_context"), patch.object(cache, "verify_recipes"), \
+                    patch.object(cache, "installed_versions", return_value={}), \
+                    patch.object(cache, "run", return_value=str(cellar)), \
+                    patch.object(cache, "checked") as command, patch.dict(os.environ, {
+                        "GITHUB_OUTPUT": str(output), "GITHUB_RUN_ID": "7", "GITHUB_RUN_ATTEMPT": "1"}):
+                cache.build("llvm")
+            command.assert_called_once_with("brew", "install", "--formula", "--overwrite", "llvm")
+            self.assertIn("cache_key=llvm-key-7-1\n", output.read_text())
+            with tarfile.open(folder / "kegs.tar") as stream:
+                self.assertIn("llvm/2/INSTALL_RECEIPT.json", stream.getnames())
+
 
 if __name__ == "__main__":
     unittest.main()
