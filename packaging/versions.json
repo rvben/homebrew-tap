@@ -76,23 +76,23 @@
     }
   },
   "upd": {
-    "version": "0.18.13",
+    "version": "0.19.0",
     "sources": {
       "mac_arm": {
-        "url": "https://github.com/rvben/upd/releases/download/v0.18.13/upd-v0.18.13-aarch64-apple-darwin.tar.gz",
-        "sha256": "6c19d53cbe82f3cfa2a3c019f4e9f99589169dc07c90b22778c6ee46bba4f489"
+        "url": "https://github.com/rvben/upd/releases/download/v0.19.0/upd-v0.19.0-aarch64-apple-darwin.tar.gz",
+        "sha256": "99455d5038e8d2437a3a837684325ee18c499a4d030a1ff54efe8bb242156785"
       },
       "mac_intel": {
-        "url": "https://github.com/rvben/upd/releases/download/v0.18.13/upd-v0.18.13-x86_64-apple-darwin.tar.gz",
-        "sha256": "fb9748275ce3f10084e34cf1a013aaaf4fdb81517d71749963ee2bbcc3cd4cec"
+        "url": "https://github.com/rvben/upd/releases/download/v0.19.0/upd-v0.19.0-x86_64-apple-darwin.tar.gz",
+        "sha256": "89bc04510a01906fd2ed07cadefc8757e60a3cec912e98547a414080c5d72aa2"
       },
       "linux_arm": {
-        "url": "https://github.com/rvben/upd/releases/download/v0.18.13/upd-v0.18.13-aarch64-unknown-linux-gnu.tar.gz",
-        "sha256": "941adc4241842a34392fba7b1d39af20eae7c43c5baa749a7561a3e1ad5ccb84"
+        "url": "https://github.com/rvben/upd/releases/download/v0.19.0/upd-v0.19.0-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "a153a033d8bb722910bd1455aae4cca3eb01f5a374bdbe69c8ea17541ff8372a"
       },
       "linux_intel": {
-        "url": "https://github.com/rvben/upd/releases/download/v0.18.13/upd-v0.18.13-x86_64-unknown-linux-gnu.tar.gz",
-        "sha256": "87f3b20e657f472a7bfa69c3f169c1cb0663ce5295645ff369d6d1ed8425ef26"
+        "url": "https://github.com/rvben/upd/releases/download/v0.19.0/upd-v0.19.0-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "fe46f6b072276a3879c24036a8e393fe4998d261a6e3fcef70ee8f32ebff293f"
       }
     }
   },
