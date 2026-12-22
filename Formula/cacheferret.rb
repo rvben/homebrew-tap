@@ -1,30 +1,30 @@
 class Cacheferret < Formula
   desc "Find and safely clean developer caches across macOS and Linux"
   homepage "https://github.com/rvben/cacheferret"
-  version "0.5.6"
+  version "0.5.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/rvben/cacheferret/releases/download/v0.5.6/cacheferret-v0.5.6-aarch64-apple-darwin.tar.gz"
-      sha256 "fb9ce37e20b5d80aad4e3986f31db8f0a489d1d408728e35830a240fb53f09a3"
+      url "https://github.com/rvben/cacheferret/releases/download/v0.5.7/cacheferret-v0.5.7-aarch64-apple-darwin.tar.gz"
+      sha256 "3bc49a0700fe03c13f2688ef652825c33b39b070dfefdbeed67b62499b540512"
     end
 
     on_intel do
-      url "https://github.com/rvben/cacheferret/releases/download/v0.5.6/cacheferret-v0.5.6-x86_64-apple-darwin.tar.gz"
-      sha256 "a64f2b98b78cfdb31a5da9743301bb4da37d7d25da4292ef82eb5215f3f9c054"
+      url "https://github.com/rvben/cacheferret/releases/download/v0.5.7/cacheferret-v0.5.7-x86_64-apple-darwin.tar.gz"
+      sha256 "3974323a1b54b01352f8b9ceaf6cc2ec43b5af9ffe582b56537ab5814f61071d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rvben/cacheferret/releases/download/v0.5.6/cacheferret-v0.5.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "14df47db90ebda5697d7a4e7f48dc51441577dc1bf77e2df86dde32cf2eb819e"
+      url "https://github.com/rvben/cacheferret/releases/download/v0.5.7/cacheferret-v0.5.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cd641ab91662f1c3b055483dbd5180039d56400d98032b8d7f920976a12fddf1"
     end
 
     on_intel do
-      url "https://github.com/rvben/cacheferret/releases/download/v0.5.6/cacheferret-v0.5.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0b4f201be3897a918e83777366205d6877a72d2623a69199453f65bf94ef79af"
+      url "https://github.com/rvben/cacheferret/releases/download/v0.5.7/cacheferret-v0.5.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "634124ffd3744c12ab17bede574852ae389737c99b9be70841ff49ead031c1e9"
     end
   end
 
