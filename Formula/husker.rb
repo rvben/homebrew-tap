@@ -1,26 +1,26 @@
 class Husker < Formula
   desc "MicroVM manager for Firecracker (Linux) and Virtualization.framework (macOS)"
   homepage "https://github.com/rvben/husker"
-  version "0.5.6"
+  version "0.5.7"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/husker/releases/download/v0.5.6/husker-v0.5.6-aarch64-apple-darwin.tar.gz"
-      sha256 "04bd9e627ebc0732eb0e330e71f52770812f4f8bbee639c762972931b8504e2d"
+      url "https://github.com/rvben/husker/releases/download/v0.5.7/husker-v0.5.7-aarch64-apple-darwin.tar.gz"
+      sha256 "ae28f2c470a538185ee93d98da3cc4d9cffc98dddc36db5477adb7f366dcb4f0"
     else
-      url "https://github.com/rvben/husker/releases/download/v0.5.6/husker-v0.5.6-x86_64-apple-darwin.tar.gz"
-      sha256 "65dbeaa7558433754a48fb0c2444831e70a64a5f3da47345d4c075fe5e8f2aec"
+      url "https://github.com/rvben/husker/releases/download/v0.5.7/husker-v0.5.7-x86_64-apple-darwin.tar.gz"
+      sha256 "24f05ed5865758dc71e3ec931b5ecdb5691d2bea047017286f34d180f18ee5a5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/husker/releases/download/v0.5.6/husker-v0.5.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c2bc73d6302eaac93063796fb7a3fbf180c16bc33af1020979748e183c46725f"
+      url "https://github.com/rvben/husker/releases/download/v0.5.7/husker-v0.5.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "47f05b8caa4548c128fba3a708261b40fd9bcc0b205a373b6690d8e577c9620e"
     else
-      url "https://github.com/rvben/husker/releases/download/v0.5.6/husker-v0.5.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0d35d1eb90a11cb054009b850452ae74bd3b2e262d5b525c38d2970eb74ceb67"
+      url "https://github.com/rvben/husker/releases/download/v0.5.7/husker-v0.5.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8fa6b14857e3e3ec9e98838ac30d626d30b75c2ac81dd00faea44d4447ac5948"
     end
   end
 
