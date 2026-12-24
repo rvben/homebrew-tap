@@ -1,22 +1,22 @@
 {
   "outlook-cli": {
-    "version": "0.2.6",
+    "version": "0.2.7",
     "sources": {
       "mac_arm": {
-        "url": "https://github.com/rvben/outlook-cli/releases/download/v0.2.6/outlook-v0.2.6-aarch64-apple-darwin.tar.gz",
-        "sha256": "b2877b160fd245e6a175f2565f37f0a62f115f76943b25d4dfd442836b21f883"
+        "url": "https://github.com/rvben/outlook-cli/releases/download/v0.2.7/outlook-v0.2.7-aarch64-apple-darwin.tar.gz",
+        "sha256": "42ac70e4ead5698c8051d2dde585207c9a38af401641c5bf769a5415888a9065"
       },
       "mac_intel": {
-        "url": "https://github.com/rvben/outlook-cli/releases/download/v0.2.6/outlook-v0.2.6-x86_64-apple-darwin.tar.gz",
-        "sha256": "cdef1da7b74826f287001d83310366e8135bbc9b4e64278cc5541989a4dc132f"
+        "url": "https://github.com/rvben/outlook-cli/releases/download/v0.2.7/outlook-v0.2.7-x86_64-apple-darwin.tar.gz",
+        "sha256": "e7778f3980d625197355f07f5e7a72a488650bbd4b965b8460140573f48071bd"
       },
       "linux_arm": {
-        "url": "https://github.com/rvben/outlook-cli/releases/download/v0.2.6/outlook-v0.2.6-aarch64-unknown-linux-gnu.tar.gz",
-        "sha256": "80bc030cfda4814edd85eff0a22b732c107b68d6b3a9a28f0404b258ec44f946"
+        "url": "https://github.com/rvben/outlook-cli/releases/download/v0.2.7/outlook-v0.2.7-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "6f9fba48692a21acdd86c51b091b89d594003152334ce5358bb96dec0e9fb96c"
       },
       "linux_intel": {
-        "url": "https://github.com/rvben/outlook-cli/releases/download/v0.2.6/outlook-v0.2.6-x86_64-unknown-linux-gnu.tar.gz",
-        "sha256": "630efbe336113532a6ffd649097cfcf1c92f9c5f1eb8bff1f9741e0312680bfd"
+        "url": "https://github.com/rvben/outlook-cli/releases/download/v0.2.7/outlook-v0.2.7-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "b6309c568012dd7cc4197b0e45a459cdf345af980ee764876a99fe187f030ad3"
       }
     }
   },
