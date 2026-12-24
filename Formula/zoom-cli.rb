@@ -1,26 +1,26 @@
 class ZoomCli < Formula
   desc "CLI for Zoom"
   homepage "https://github.com/rvben/zoom-cli"
-  version "0.2.9"
+  version "0.2.10"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/zoom-cli/releases/download/v0.2.9/zoom-cli-v0.2.9-aarch64-apple-darwin.tar.gz"
-      sha256 "cfa80d6e7d5c99e02ac5b1778b58be7157d49c98a091460c7276d7b4d42741ef"
+      url "https://github.com/rvben/zoom-cli/releases/download/v0.2.10/zoom-cli-v0.2.10-aarch64-apple-darwin.tar.gz"
+      sha256 "f006c4a5f05c47f2c10876179ff763007b922f2fbbd034daa49077934df81642"
     else
-      url "https://github.com/rvben/zoom-cli/releases/download/v0.2.9/zoom-cli-v0.2.9-x86_64-apple-darwin.tar.gz"
-      sha256 "3f5cc9063e3a18c8d55bf5826360e8966b7dc48a019a321211ac6f7c19d8ca78"
+      url "https://github.com/rvben/zoom-cli/releases/download/v0.2.10/zoom-cli-v0.2.10-x86_64-apple-darwin.tar.gz"
+      sha256 "6526fa3b2fcac28689be0bcb458d847f4f4530eb9cf9587865a51dd6a5abb179"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/zoom-cli/releases/download/v0.2.9/zoom-cli-v0.2.9-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3ce2f52e1ee716823852fe9e27525b11226444ba0fb155b09279eb5f1b9e1598"
+      url "https://github.com/rvben/zoom-cli/releases/download/v0.2.10/zoom-cli-v0.2.10-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d191c321ab3df8ec78eac6cb023f01ef2b1ac4d480c9bc6f3cec6e00d574400d"
     else
-      url "https://github.com/rvben/zoom-cli/releases/download/v0.2.9/zoom-cli-v0.2.9-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6c74c5f647a9be0bf5c6942c52c375a0785291151649e395675c9a9fadddc038"
+      url "https://github.com/rvben/zoom-cli/releases/download/v0.2.10/zoom-cli-v0.2.10-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cc31053e0c1d8b83bd20d892729087283ad92188e376305952b04cc359b25b9e"
     end
   end
 
