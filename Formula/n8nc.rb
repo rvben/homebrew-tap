@@ -1,26 +1,26 @@
 class N8nc < Formula
   desc "CLI for n8n workflow automation"
   homepage "https://github.com/rvben/n8nc"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/n8nc/releases/download/v0.6.0/n8nc-v0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8eb71e2909052b8a57dd61c702e353c6dddb6198507c86fe4362a1acc79ea798"
+      url "https://github.com/rvben/n8nc/releases/download/v0.6.1/n8nc-v0.6.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a81a85f826af7571b6cff221f51120359aa7f516ebaf60218b44558e7e05056b"
     else
-      url "https://github.com/rvben/n8nc/releases/download/v0.6.0/n8nc-v0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "510da89149bbac891c70ec3ed0cd905afc9279203a0b0d15025d5bd0984a5dfd"
+      url "https://github.com/rvben/n8nc/releases/download/v0.6.1/n8nc-v0.6.1-x86_64-apple-darwin.tar.gz"
+      sha256 "d0a766d27959519f37f195283e7830b376ffd7f69fab95ddfc3970058e78026d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/n8nc/releases/download/v0.6.0/n8nc-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6a17a071cff19d60caac79a953ab7a23dc0403c58a0c0d33ef08a5a35a741da3"
+      url "https://github.com/rvben/n8nc/releases/download/v0.6.1/n8nc-v0.6.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e0a2df5433e5ed84a13f6f6dcd7de88d4194a573a1333cb5071fb6c4f0fb785d"
     else
-      url "https://github.com/rvben/n8nc/releases/download/v0.6.0/n8nc-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "59126590de795a44142fdb39bbf2f7b51a3d98305e365ab6db9a19b5b4aba061"
+      url "https://github.com/rvben/n8nc/releases/download/v0.6.1/n8nc-v0.6.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "56c3df3539d83c98d8be72d98abb631be63ca6b1068c3c533a7accd668667530"
     end
   end
 
