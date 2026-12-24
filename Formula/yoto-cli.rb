@@ -1,26 +1,26 @@
 class YotoCli < Formula
   desc "Manage Yoto Make Your Own playlists from the command-line"
   homepage "https://github.com/rvben/yoto-cli"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/yoto-cli/releases/download/v0.2.1/yoto-cli-v0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "cfe1156f4fa26ddef529b7972af98c386b7508e7e18aed44c74303331382b143"
+      url "https://github.com/rvben/yoto-cli/releases/download/v0.2.2/yoto-cli-v0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "d0de3d65cfdf27ebe61e8bd6eb6a1fa2b1c2ab544a82c961ea9fd36a0ac1448e"
     else
-      url "https://github.com/rvben/yoto-cli/releases/download/v0.2.1/yoto-cli-v0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "f746502746e301a6273fadc59bff28a079cf071c5f3da42092e08f2a52defd58"
+      url "https://github.com/rvben/yoto-cli/releases/download/v0.2.2/yoto-cli-v0.2.2-x86_64-apple-darwin.tar.gz"
+      sha256 "a65358e83f2c098b4f9fff4ea419fcebce28b740d60aeced30d36ffcb598a613"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/yoto-cli/releases/download/v0.2.1/yoto-cli-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f532be40e5e8f17bfabda2d06768ce3678c61900214f74bf2ffd4f0946d8c607"
+      url "https://github.com/rvben/yoto-cli/releases/download/v0.2.2/yoto-cli-v0.2.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "227725d17e95cc5a3bdbba7c3d1716bcbb9704671b692f8c37a43be7a49bfe69"
     else
-      url "https://github.com/rvben/yoto-cli/releases/download/v0.2.1/yoto-cli-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "594f5ac2b281678b15b91b62692e1d3f0709bd9cae7ad6340be7d707de4925ec"
+      url "https://github.com/rvben/yoto-cli/releases/download/v0.2.2/yoto-cli-v0.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "919a26377ec341fff885d5465451bc728cb49b428f684b82fa9aa525f6da25c2"
     end
   end
 
