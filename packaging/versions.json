@@ -154,19 +154,19 @@
     }
   },
   "vership": {
-    "version": "0.5.37",
+    "version": "0.5.38",
     "sources": {
       "mac_arm": {
-        "url": "https://github.com/rvben/vership/releases/download/v0.5.37/vership-v0.5.37-aarch64-apple-darwin.tar.gz",
-        "sha256": "e2a766d835d6d9b387d1302f6ad475b83b8f1a288bf7754f2a64415df3fe5bc1"
+        "url": "https://github.com/rvben/vership/releases/download/v0.5.38/vership-v0.5.38-aarch64-apple-darwin.tar.gz",
+        "sha256": "9e4d87d508d2538d94c7bd9c2e41bdb3e924aaebe397546aa74a0b772a285361"
       },
       "mac_intel": {
-        "url": "https://github.com/rvben/vership/releases/download/v0.5.37/vership-v0.5.37-x86_64-apple-darwin.tar.gz",
-        "sha256": "0d97e6173a86b8c38f834972d34da60f4f2fc4430555ba500926217624549f22"
+        "url": "https://github.com/rvben/vership/releases/download/v0.5.38/vership-v0.5.38-x86_64-apple-darwin.tar.gz",
+        "sha256": "6de05613fa1003c3945c6d8c8a0abc2aeb944b721c117075cfe566ef55fa1c10"
       },
       "linux_source": {
-        "url": "https://static.crates.io/crates/vership/vership-0.5.37.crate",
-        "sha256": "c6223e823ed272c73c58fa648557a86daeba5be08f388b7474f0710b1ac30e79"
+        "url": "https://static.crates.io/crates/vership/vership-0.5.38.crate",
+        "sha256": "5d7f1ea6addc2e2fb0fdc2a2079ec62f77c1fe5b17b6332c991c5d85a6b5e516"
       }
     }
   }
