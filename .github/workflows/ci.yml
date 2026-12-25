@@ -22,9 +22,9 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.13'
-      - run: python3 -m unittest discover -s tests -v
-      - run: python3 scripts/update_formulas.py --check
-      - run: git diff --check 4b825dc642cb6eb9a060e54bf8d69288fbee4904 HEAD
+      - run: make test
+      - run: make check-formulas
+      - run: make whitespace-check
   install:
     needs: validate
     strategy:
@@ -39,14 +39,9 @@ jobs:
           persist-credentials: false
       - uses: Homebrew/actions/setup-homebrew@d482da0e602890d3160aade42e72c8556103bf04
       - name: Check formula style
-        run: |
-          python3 - <<'PY'
-          import json, subprocess
-          names = json.load(open('packaging/projects.json'))
-          subprocess.run(['brew', 'style', *[f'Formula/{name}.rb' for name in names]], check=True)
-          PY
+        run: make style
       - name: Install and test managed formulas
-        run: python3 scripts/test_install.py
+        run: make test-install
   intel-plan:
     needs: validate
     permissions:
