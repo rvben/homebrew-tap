@@ -1,26 +1,26 @@
 class Clihatch < Formula
   desc "Scaffold a clispec-compliant, agent-facing Rust CLI in seconds"
   homepage "https://github.com/rvben/clihatch"
-  version "0.1.6"
+  version "0.1.7"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/clihatch/releases/download/v0.1.6/clihatch-v0.1.6-aarch64-apple-darwin.tar.gz"
-      sha256 "7f505046c1d91dbf756c3940782910f218ddc9e067d2aae763394d968d912848"
+      url "https://github.com/rvben/clihatch/releases/download/v0.1.7/clihatch-v0.1.7-aarch64-apple-darwin.tar.gz"
+      sha256 "e8ff5016bd4c18cb43062d3d40d9bcdcf3e1dd5f5123b90fa6b591dc2988ee1d"
     else
-      url "https://github.com/rvben/clihatch/releases/download/v0.1.6/clihatch-v0.1.6-x86_64-apple-darwin.tar.gz"
-      sha256 "a4d2dc404f1431b914400583f1d4da89c100dc8fac11bf6680c6832edf65e68c"
+      url "https://github.com/rvben/clihatch/releases/download/v0.1.7/clihatch-v0.1.7-x86_64-apple-darwin.tar.gz"
+      sha256 "fbc4395973bb1c74ef345f464de5dacdbc7fc7f5664406c5731279a0cad3e08a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rvben/clihatch/releases/download/v0.1.6/clihatch-v0.1.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "45102264eabfdc4056c308e5ce96bd99aebe7ce6c3fbb0552919465acc03b4db"
+      url "https://github.com/rvben/clihatch/releases/download/v0.1.7/clihatch-v0.1.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c71bbf83f013b97161a4c51e17f32ec054e0b3659240b46fb337fab2d3c188bb"
     else
-      url "https://github.com/rvben/clihatch/releases/download/v0.1.6/clihatch-v0.1.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4272910b2acfda93016cf797f09f676241440cdcc06da9bf948568f069ce4a31"
+      url "https://github.com/rvben/clihatch/releases/download/v0.1.7/clihatch-v0.1.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6645fcce8a4624686cd35919e0695f3ab54eb5ebeef43c90fd12b1096cfbc6f2"
     end
   end
 
